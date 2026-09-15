@@ -91,7 +91,6 @@ alias mimuw_unmount='fusermount -u ~/zdalne_mimuw/'
 alias remote_unmount='fusermount -u ~/zdalne/'
 alias mimuw_key='ssh-add -t 360s ~/.klucze/mimuw'
 {{ if eq .chezmoi.os "linux" }}alias aktualizuj="sudo apt-get update && sudo apt-get dist-upgrade"{{ end }}
-alias orzel-proxy='ssh -C2qTnN -D8080 ws-orzel'
 {{ if eq .chezmoi.os "linux" }}alias bat=batcat{{ end }}
 alias mdview=frogmouth
 alias pip="noglob pip"
