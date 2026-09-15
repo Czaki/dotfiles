@@ -26,9 +26,8 @@
  
 {{ if eq .chezmoi.os "linux" }}
 [".pyenv"]
-	type = "git-repo"
+  	type = "git-repo"
     url = "https://github.com/pyenv/pyenv.git"
-	sparseCheckout = ["*", "!shims", "!versions", "!cache"]
     refreshPeriod = "168h"
     
 

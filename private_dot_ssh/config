@@ -69,3 +69,14 @@ Host mikrus
     IdentityFile ~/.ssh/mikrus_gbokota
     Port 10213
     User gbokota
+
+Host login_icm
+  User gbokota
+  HostName login.icm.edu.pl
+  IdentityFile ~/.ssh/mimuw
+
+Host okeanos
+    User gbokota
+    HostName okeanos
+    IdentityFile ~/.ssh/mimuw
+    ProxyCommand ssh login_icm -W %h:%p

@@ -99,7 +99,7 @@ alias pipx="noglob pipx"
 alias uv="noglob uv"
 alias upi="uv pip install"
 
-alias students-proxy='ssh -C2qTnN -D8080 students'
+alias students-proxy='ssh -C2qTnN -o ExitOnForwardFailure=yes -D8080 students'
 
 zstyle ':mime:.tex:' handler vim %s
 zstyle ':completion:*:*:(^rm):*:*files' ignored-patterns '*?.o' '*?.c~' '*?.old' '*?.pro'
@@ -122,4 +122,14 @@ eval "$(chezmoi completion zsh)"
 eval "$(register-python-argcomplete pipx)"
 
 PATH="${HOME}/.pixi/bin:${PATH}"
+
+if [[ -d "$HOME/.juliaup/bin" ]]; then
+  path=("$HOME/.juliaup/bin" $path)
+fi
+
+if [[ -r "$HOME/.julia/juliaup/completions/zsh.zsh" ]]; then
+  source "$HOME/.julia/juliaup/completions/zsh.zsh"
+fi
+
 export PATH
+
