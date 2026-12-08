@@ -1,3 +1,5 @@
+.claude/settings.local.json
+.junie/*
 # directory for temporary files to reproduce bug
 bug_reproduce 
 
@@ -62,3 +64,5 @@ Sessionx.vim
 tags
 # Persistent undo
 [._]*.un~
+
+**/.claude/settings.local.json
